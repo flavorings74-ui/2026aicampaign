@@ -127,6 +127,12 @@ section>.val{max-width:1400px}
 @media(max-width:800px){.six{grid-template-columns:1fr}.six p{white-space:normal}.cs{grid-template-columns:1fr;gap:1rem;font-size:1.8rem}.tl div,.cd{width:100%}.ten{grid-template-columns:repeat(2,1fr)}section>.one{white-space:normal}}
 @media(max-width:800px){.names span{font-size:.85rem}.grp img{box-shadow:.3rem .3rem 0 var(--g)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar u{transition:none}}
+
+/* Results: keep both status tags on the same baseline. */
+#s2 .result-tags{display:flex;justify-content:center;align-items:center;gap:.45rem;flex-wrap:wrap}
+#s2 .gpt-tag{background:transparent;color:var(--k);box-shadow:inset 0 0 0 1px var(--k)}
+#s7>.data-loop{max-width:1200px;white-space:nowrap}
+@media(max-width:800px){#s7>.data-loop{white-space:normal;text-wrap:balance}}
 </style>
 </head>
 <body>
@@ -168,7 +174,7 @@ section>.val{max-width:1400px}
 <section id="s2" data-t="成果">
   <h2>5 个页面，单页最多 4 天</h2>
   <div class="cards">
-    <div class="cd"><span class="t">9 月上线</span><h3>What's New</h3><div class="n">4,535<small>活跃用户</small></div><p>服务产品上新，内容由后台统一管理</p></div>
+    <div class="cd"><div class="result-tags"><span class="t">9 月上线</span><span class="t gpt-tag">已被 GPT 收录</span></div><h3>What's New</h3><div class="n">4,535<small>活跃用户</small></div><p>服务产品上新，内容由后台统一管理</p></div>
     <div class="cd"><span class="t">9 月上线</span><h3>Creator Academy</h3><div class="n">2,891<small>活跃用户</small></div><p>服务达人成长，教学视频为主，已建 GA4 漏斗</p></div>
     <div class="cd"><span class="t">9 月上线</span><h3>Newsroom</h3><div class="n">1,418<small>活跃用户</small></div><p>服务 PR 文章，统一的对外资料入口</p></div>
     <div class="cd"><span class="t">共用后台</span><h3>运营后台</h3><div class="n">51 条<small>内容，3 人在用</small></div><p>基于 Supabase，存储前三个页面的内容</p></div>
@@ -190,14 +196,7 @@ section>.val{max-width:1400px}
   </div>
 </section>
 
-<section id="sx1" data-t="能力">
-  <h2>不只是图文，是能用的页面</h2>
-  <div class="cards cap">
-    <div class="cd"><span class="t">视频</span><h3>能放视频</h3><div class="n">14 条</div><p>Academy 10 条，What's New 4 条</p></div>
-    <div class="cd"><span class="t">嵌套</span><h3>能做层级</h3><div class="n">列表 → 详情</div><p>首页进入子页面，内容分层展示</p></div>
-    <div class="cd"><span class="t">跳转</span><h3>能互相跳转</h3><div class="n">页面互通</div><p>入口和按钮串起转化链路</p></div>
-  </div>
-</section>
+
 
 <section id="s4" data-t="方法">
   <h2>7 步 SOP，每一步可复用</h2>
@@ -232,18 +231,11 @@ section>.val{max-width:1400px}
     <p>What's New　23 秒</p><div class="bar"><u data-w="62%"></u></div>
     <p>Newsroom　10 秒</p><div class="bar"><u data-w="27%"></u></div>
   </div>
-  <p class="lead" style="font-size:1.2rem">第 7 步数据闭环：看数据 → 改页面 → 再验证（下一步优化 Newsroom）</p>
+  <p class="lead data-loop" style="font-size:1.2rem">第 7 步数据闭环：看数据 → 改页面 → 再验证（下一步优化 Newsroom）</p>
   <p class="m" style="font-size:.8rem;max-width:900px">用户平均互动时长。GA4，9 月上线至今 3 个月，数据含内部访问。</p>
 </section>
 
-<section id="s10" data-t="推广">
-  <h2>从我会，到大家都会</h2>
-  <p class="lead">MyyShop 业务部门，都可以用。</p>
-  <div>
-    <span class="tag">活动专题页</span><span class="tag">规则说明页</span><span class="tag">平台通知页</span><span class="tag">招募报名页</span><span class="tag">邮件、社媒承接页</span>
-  </div>
-  <p class="m">每天都会遇到的需求：时效强、结构清晰，正是 AI 最擅长的页面。</p>
-</section>
+
 
 <section id="s11" data-t="团队">
   <h2>做这件事的人</h2>
@@ -260,7 +252,27 @@ section>.val{max-width:1400px}
   <p class="m" style="font-size:.9rem">这份汇报，也是用这套 SOP 做出来的网页。</p>
 </section>
 
-<section data-ap="first" id="s6" data-t="附·规则">
+<section data-ap="first" id="sx1" data-t="附·能力">
+  <p class="m aptag">附录：问答备查，不计入 5 分钟</p>
+  <h2>不只是图文，是能用的页面</h2>
+  <div class="cards cap">
+    <div class="cd"><span class="t">视频</span><h3>能放视频</h3><div class="n">14 条</div><p>Academy 10 条，What's New 4 条</p></div>
+    <div class="cd"><span class="t">嵌套</span><h3>能做层级</h3><div class="n">列表 → 详情</div><p>首页进入子页面，内容分层展示</p></div>
+    <div class="cd"><span class="t">跳转</span><h3>能互相跳转</h3><div class="n">页面互通</div><p>入口和按钮串起转化链路</p></div>
+  </div>
+</section>
+
+<section data-ap="1" id="s10" data-t="附·推广">
+  <p class="m aptag">附录：问答备查，不计入 5 分钟</p>
+  <h2>从我会，到大家都会</h2>
+  <p class="lead">MyyShop 业务部门，都可以用。</p>
+  <div>
+    <span class="tag">活动专题页</span><span class="tag">规则说明页</span><span class="tag">平台通知页</span><span class="tag">招募报名页</span><span class="tag">邮件、社媒承接页</span>
+  </div>
+  <p class="m">每天都会遇到的需求：时效强、结构清晰，正是 AI 最擅长的页面。</p>
+</section>
+
+<section data-ap="1" id="s6" data-t="附·规则">
   <p class="m aptag">附录：问答备查，不计入 5 分钟</p>
   <h2>人机协同系统：10 条规则</h2>
   <p class="lead m">从目标、输入、核对到验收，每一环都有规则</p>
